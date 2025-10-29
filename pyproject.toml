@@ -1,0 +1,19 @@
+[project]
+name = "task-management-api"
+version = "0.1.0"
+description = "A scalable REST API with authentication and role-based access control"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.120.1",
+    "uvicorn[standard]>=0.38.0",
+    "python-multipart>=0.0.6",
+    "bcrypt>=4.0.0",
+    "python-jose[cryptography]>=3.3.0",
+    "sqlalchemy>=2.0.0",
+    "psycopg2-binary>=2.9.9",
+    "python-dotenv>=1.0.0",
+    "alembic>=1.13.0",
+    "pydantic-settings>=2.0.0",
+    "email-validator>=2.0.0",
+]
