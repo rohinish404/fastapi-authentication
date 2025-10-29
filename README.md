@@ -2,6 +2,12 @@
 
 A scalable REST API with JWT authentication, role-based access control, and CRUD operations for task management.
 
+
+https://github.com/user-attachments/assets/9d380e1d-848a-4bfb-bc7d-7417e81d7107
+
+
+
+
 ## Features
 
 ### Backend (Primary Focus)
